@@ -1,0 +1,20 @@
+# Visual Studio and build output
+.vs/
+.sf/
+Debug/
+Release/
+x64/
+*.obj
+*.pdb
+*.ilk
+*.log
+*.user
+*.exe
+*.lnk
+*.zip
+
+# Bundled GLUT dependencies and assignment screenshots
+!/ThirdParty/GLUT/glut.h
+!/ThirdParty/GLUT/glut32.lib
+!/ThirdParty/GLUT/glut32.dll
+!/Documentation/Screenshots/*.png
